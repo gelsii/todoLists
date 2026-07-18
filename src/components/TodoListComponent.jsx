@@ -44,9 +44,7 @@ export default function TodoListComponent() {
         <p className="text-sm flex justify-start items-start text-red-500 mt-1">
           Please enter some text...
         </p>
-      ) : (
-        ""
-      )}
+      ) : null}
 
       <div className="w-full h-full bg-amber-50 mt-5 rounded-2xl overflow-y-auto overflow-x-hidden">
         <ul className="flex flex-col justify-center items-center gap-2 px-2">
